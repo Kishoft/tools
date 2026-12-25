@@ -36,7 +36,7 @@
           "properties": {
             "display_host": false
           },
-          "template": " {{ if .WSL }}WSL at {{ end }}{{ if .SSHSession }}\uf817 {{ end }}{{ .UserName }} @ {{ .HostName }}",
+          "template": " {{ if .WSL }}WSL at {{ end }}{{ if .SSHSession }}\udb80\udf18 {{ end }}{{ .UserName }} @ {{ .HostName }}",
           "trailing_diamond": "\ue0b0",
           "type": "session"
         },
@@ -63,7 +63,7 @@
             "fetch_upstream_icon": true,
             "fetch_worktree_count": true
           },
-          "template": " {{ .UpstreamIcon }}{{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }} \uf044 {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf046 {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }} \uf692 {{ .StashCount }}{{ end }}",
+          "template": " {{ .UpstreamIcon }}{{ .HEAD }}{{if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ if .Working.Changed }} \uf044 {{ .Working.String }}{{ end }}{{ if and (.Working.Changed) (.Staging.Changed) }} |{{ end }}{{ if .Staging.Changed }} \uf046 {{ .Staging.String }}{{ end }}{{ if gt .StashCount 0 }} \udb80\udd93 {{ .StashCount }}{{ end }}",
           "type": "git"
         },
         {
@@ -93,7 +93,7 @@
           "properties": {
             "fetch_package_manager": true,
             "npm_icon": " <#cc3a3a>\ue5fa</> ",
-            "yarn_icon": " <#348cba>\uf61a</>"
+            "yarn_icon": " <#348cba>\udb80\udd1b</>"
           },
           "style": "diamond",
           "template": "\ue718{{ if .PackageManagerIcon }}{{ .PackageManagerIcon }}{{ end }}{{ .Full }}",
@@ -132,7 +132,7 @@
           "foreground": "#06aad5",
           "leading_diamond": "\ue0b6",
           "style": "diamond",
-          "template": "\ufcd1 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }}",
+          "template": "\udb81\udfd3 {{ if .Error }}{{ .Error }}{{ else }}{{ .Full }}{{ end }}",
           "trailing_diamond": "\ue0b4",
           "type": "go"
         },
@@ -222,7 +222,7 @@
           "foreground": "#ffffff",
           "leading_diamond": "\ue0b6",
           "style": "diamond",
-          "template": "\ufd31{{.Context}}{{if .Namespace}} :: {{.Namespace}}{{end}}",
+          "template": "\udb82\udc33{{.Context}}{{if .Namespace}} :: {{.Namespace}}{{end}}",
           "trailing_diamond": "\ue0b4",
           "type": "kubectl"
         },
@@ -292,7 +292,7 @@
             "style": "full"
           },
           "style": "diamond",
-          "template": "<#e0e0e0>\ue0b6</><,#e0e0e0>\uf74a</><#e0e0e0>\ue0b0</> {{ path .Path .Location }} ",
+          "template": "<#e0e0e0>\ue0b6</><,#e0e0e0>\udb80\ude4b</><#e0e0e0>\ue0b0</> {{ path .Path .Location }} ",
           "type": "path"
         }
       ],
@@ -365,7 +365,7 @@
       "foreground": "p:white",
       "leading_diamond": "\ue0b6",
       "style": "diamond",
-      "template": " \ufd03 {{ .Name }} ",
+      "template": " \udb82\udc05 {{ .Name }} ",
       "tips": [
         "az"
       ],
